@@ -159,11 +159,15 @@ if __name__ == "__main__":
         engine.monitor()
 
         # 2. 如果需要本地手动回测，可解开下方代码
-        # from backtest_module import BacktestEngine # 假设你将回测类放到了独立文件
-        # data = engine.get_market_data(period="15y")
+        # from backtest_module import BacktestEngine  # 假设你将回测类放到了独立文件
+
+        # period = "15y"
+        # data = engine.get_market_data(period=period)
         # bt = BacktestEngine(CONFIG)
         # bt.run(data)
-        # print(bt.get_summary_text())
+        # summary = bt.get_summary_text(period_name=period)
+        # print(summary)
+        # engine.bot.send("✅ 回测完成", summary, "blue")
 
     except Exception as e:
         error_msg = f"脚本运行出错: {str(e)}"
