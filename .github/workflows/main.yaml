@@ -1,0 +1,48 @@
+name: QQQ Strategy Monitor (Stateful)
+
+on:
+  schedule:
+    # 每天北京时间凌晨 03:42 运行（避开整点，防 Yahoo 限流）
+    - cron: '42 19 * * 1-5' 
+  workflow_dispatch: # 允许手动点击按钮测试
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    # 必须赋予写入权限，否则无法自动更新 JSON 状态文件
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version-file: "pyproject.toml"
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Run Monitor
+        env:
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+        run: |
+          uv run bull_market_sniper.py
+
+      - name: Commit and Push state change
+        # 只有当状态文件确实被修改时才执行推送
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          if [ -f strategy_state.json ]; then
+            git add strategy_state.json
+            git commit -m "chore: update strategy state [skip ci]" || echo "No changes to commit"
+            git push
+          fi
