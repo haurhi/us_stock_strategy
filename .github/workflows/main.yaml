@@ -32,7 +32,7 @@ jobs:
 
       - name: Run Monitor
         env:
-          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          FEISHU_WEBHOOK_1: ${{ secrets.FEISHU_WEBHOOK_1 }}
         run: |
           uv run bull_market_sniper.py
 
