@@ -145,9 +145,15 @@ class StrategyEngine:
                 self.state.save(new_units, "BUY_INCREMENT")
             else:
                 print("已达到满仓状态，跳过通知。")
+                self.bot.send("⚠️ 策略加仓信号", "已达到满仓状态，跳过通知。", "orange")
 
         else:
             print(f"[{datetime.now()}] 价格: {curr_price}，均线: {ma200}，持仓: {units}/5。无操作。")
+            self.bot.send(
+                "ℹ️ 策略监控日志",
+                f"当前价格: {curr_price}\nMA200: {ma200}\n持仓进度: {units}/5\n无操作触发。",
+                "blue",
+            )
 
 
 # ================= 执行入口 =================

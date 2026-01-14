@@ -129,13 +129,11 @@ class BacktestEngine:
         m = self.metrics
         return (
             f"📊 **牛市狙击策略回测报告 ({period_name})**\n"
-            f"--- \n"
             f"💰 **累计净值**: {m['total_return']}\n"
             f"📈 **年化收益 (CAGR)**: {m['cagr']}\n"
             f"📉 **最大回撤 (MDD)**: {m['max_drawdown']}\n"
             f"⚖️ **夏普比率 (Sharpe)**: {m['sharpe_ratio']}\n"
             f"🏁 **基准 QQQ 收益**: {m['hold_qqq_return']}\n"
             f"🔄 **仓位调整次数**: {m['trade_count']} 次\n"
-            f"--- \n"
-            f"💡 **分批逻辑**: 5笔均衡建仓，跌破MA200-3%一键清仓。"
+            f"💡 **分批逻辑**: 5笔均衡建仓，跌破MA200-3%一键清仓"
         )
