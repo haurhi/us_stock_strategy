@@ -92,7 +92,7 @@ def load_targets_config():
 CONFIG = {
     "feishu_webhook": os.getenv("FEISHU_WEBHOOK_SEC"),  # 飞书webhook地址
     "targets": load_targets_config(),  # 从配置文件加载监控目标
-    "lookback_days": int(os.getenv("SEC_LOOKBACK_DAYS", "30")),  # 默认回溯3天
+    "lookback_days": int(os.getenv("SEC_LOOKBACK_DAYS", "3")),  # 默认回溯3天
     "min_insider_trade_usd": float(os.getenv("SEC_MIN_INSIDER_TRADE_USD", "1000000")),  # 最小交易金额阈值
     "min_13dg_percent_change": float(os.getenv("SEC_MIN_13DG_PCT", "0.5")),  # 最小持股变动百分比阈值
     "state_file": os.getenv("SEC_STATE_FILE", "secform_state.json"),  # 状态文件路径
