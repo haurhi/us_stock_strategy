@@ -2,7 +2,7 @@
  * @Author       : taoqitian
  * @since        : 2026-01-13 20:36:35
  * @LastEditors  : taoqitian
- * @LastEditTime : 2026-01-15 21:15:46
+ * @LastEditTime : 2026-01-15 21:19:27
  * @Description  : 
  * @FilePath     : /us_stock_strategy/README.md
 -->
@@ -118,27 +118,28 @@ us_stock_strategy/
 
 ### 内幕交易通知
 
-Insider Trading Alert
-人物: Jeff Bezos (亚马逊创始人) 
-公司: Amazon.com Inc (AMZN) 
-动作: Sale 
-交易日: 2024-01-15 
-申报时间: 2024-01-16 09:30 
-成交股数: 50,000 股 
-成交均价: $150.25 
-成交金额: $7,512,500 
-申报后持股: 9,950,000 股 (直接持股) 
-查看原文
+** Insider Trading Alert **
+- 人物: Jeff Bezos (亚马逊创始人) 
+- 公司: Amazon.com Inc (AMZN) 
+- 动作: Sale 
+- 公交易日: 2024-01-15 
+- 公申报时间: 2024-01-16 09:30 
+- 公成交股数: 50,000 股 
+- 公成交均价: $150.25 
+- 公成交金额: $7,512,500 
+- 公申报后持股: 9,950,000 股 (直接持股) 
+- 公查看原文
 
 ### 13D/13G申报通知
-13D/13G 增持 Alert 
-申报人: Baker Bros Advisors (知名生物科技投资机构) 
-公司: Moderna Inc (MRNA) 
-申报时间: 2024-01-16 16:45 
-交易动作: Purchase 
-最新持股: 5,000,000 股, 占比 6.25% 
-相对上一份申报变动: +250,000 股 (+5.26%) 
-查看原文
+
+** 13D/13G 增持 Alert **
+- 申报人: Baker Bros Advisors (知名生物科技投资机构) 
+- 公司: Moderna Inc (MRNA) 
+- 申报时间: 2024-01-16 16:45 
+- 交易动作: Purchase 
+- 最新持股: 5,000,000 股, 占比 6.25% 
+- 相对上一份申报变动: +250,000 股 (+5.26%) 
+- 查看原文
 
 ## 🛠️ 高级用法
 
