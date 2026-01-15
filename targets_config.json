@@ -1,0 +1,92 @@
+[
+    {
+        "id": "1043298",
+        "name": "Jeff Bezos",
+        "description": "亚马逊创始人，全球顶级企业家，电商和云计算先驱，投资决策对科技和零售行业有重大影响"
+    },
+    {
+        "id": "1571705",
+        "name": "Sam Altman",
+        "description": "OpenAI CEO，人工智能领域领军人物，YC前总裁，投资布局反映AI的发展趋势"
+    },
+    {
+        "id": "1548760",
+        "name": "Mark Zuckerberg",
+        "description": "Meta创始人兼CEO，社交媒体巨头，元宇宙倡导者，投资动向对科技股有重要指示意义"
+    },
+    {
+        "id": "1494730",
+        "name": "Elon Musk",
+        "description": "特斯拉、SpaceX CEO，全球最具影响力的科技企业家，新能源和太空探索领域的领导者"
+    },
+    {
+        "id": "1294693",
+        "name": "Marc Benioff",
+        "description": "Salesforce创始人兼CEO，云计算行业先驱，企业软件领域的创新者"
+    },
+    {
+        "id": "315090",
+        "name": "Warren Buffett",
+        "description": "伯克希尔哈撒韦CEO，价值投资教父，投资动向是全球市场的风向标"
+    },
+    {
+        "id": "1263508",
+        "name": "Baker Bros Advisors",
+        "description": "知名生物科技投资机构，专注于生命科学领域，投资布局反映医药行业创新方向"
+    },
+    {
+        "id": "1197649",
+        "name": "Jensen Huang",
+        "description": "英伟达创始人兼CEO，AI芯片领导者，GPU技术先驱，投资行为对半导体和AI产业有重要影响"
+    },
+    {
+        "id": "1405109",
+        "name": "Su Lisa",
+        "description": "AMD CEO，半导体行业领导者，带领AMD在CPU和GPU市场取得重大突破"
+    },
+    {
+        "id": "1392942",
+        "name": "Liang Charles",
+        "description": "博通CEO，半导体行业资深人士，专注于企业级芯片和软件解决方案"
+    },
+    {
+        "id": "1224154",
+        "name": "NARAYEN SHANTANU",
+        "description": "Adobe CEO，创意软件领导者，数字化转型的重要推动者"
+    },
+    {
+        "id": "1823951",
+        "name": "Karp Alexander",
+        "description": "Palantir CEO，大数据分析公司创始人，专注于政府和企业的数据智能解决方案"
+    },
+    {
+        "id": "1017456",
+        "name": "ENGLANDER ISRAEL",
+        "description": "Millennium Management创始人，全球知名对冲基金经理，量化投资领域的先驱"
+    },
+    {
+        "id": "1037389",
+        "name": "Renaissance Technologies",
+        "description": "文艺复兴科技公司，全球最成功的量化对冲基金，由数学家詹姆斯·西蒙斯创立"
+    },
+    {
+        "id": "1536411",
+        "name": "Duquesne Family Office",
+        "description": "斯坦利·德鲁肯米勒家族办公室，传奇对冲基金经理，乔治·索罗斯的前chief策略师"
+    },
+    {
+        "id": "1031530",
+        "name": "SIEBEL THOMAS",
+        "description": "Siebel Systems创始人，CRM软件先驱，企业软件领域的资深投资人"
+    },
+    {
+        "id": "1189020",
+        "name": "SOON-SHIONG PATRICK",
+        "description": "NantWorks创始人，生物科技企业家，医生和科学家，专注于癌症治疗和健康科技"
+    },
+    {
+        "id": "1106578",
+        "name": "Martine Rothblatt",
+        "description": "United Therapeutics创始人兼CEO，生物科技先驱，卫星通信专家，跨性别权利倡导者"
+    }
+]
