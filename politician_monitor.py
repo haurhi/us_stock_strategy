@@ -17,6 +17,7 @@ Politician Trading Monitor - 监控美国国会议员的股票交易动态
 import json
 import os
 import re
+import random
 import time
 from datetime import datetime, timedelta, timezone
 
@@ -60,6 +61,7 @@ class FeishuBot:
 
 CONFIG = {
     "feishu_webhook": os.getenv("FEISHU_WEBHOOK_POLITICIAN"),
+    "cookie": os.getenv("QUIVER_COOKIE"),
     "config_file": "politician_config.json",
     "state_file": "politician_state.json",
     "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
@@ -111,6 +113,9 @@ def extract_trade_data(html_content):
 
 def fetch_politician_trades(url):
     headers = {"User-Agent": CONFIG["user_agent"]}
+    if CONFIG["cookie"]:
+        headers["Cookie"] = CONFIG["cookie"]
+
     try:
         response = requests.get(url, headers=headers, timeout=30)
         response.raise_for_status()
@@ -224,6 +229,10 @@ def main():
 
     for p in config:
         process_politician(p, state, bot)
+        # Random sleep to avoid 429 errors (5 to 10 seconds)
+        sleep_time = random.uniform(5, 10)
+        print(f"Sleeping for {sleep_time:.2f} seconds...")
+        time.sleep(sleep_time)
 
     save_state(state)
     print("Monitor process finished.")
