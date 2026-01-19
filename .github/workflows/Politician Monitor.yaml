@@ -1,0 +1,48 @@
+name: Politician Monitor
+
+on:
+  schedule:
+    # 每天北京时间早上 10:00 和 晚上 22:00 各运行一次
+    - cron: '0 2 * * *'
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Set up Python
+        uses: actions/python-setup@v5
+        with:
+          python-version-file: "pyproject.toml"
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Run Politician Monitor
+        env:
+          FEISHU_WEBHOOK_POLITICIAN: ${{ secrets.FEISHU_WEBHOOK_POLITICIAN }}
+          QUIVER_COOKIE: ${{ secrets.QUIVER_COOKIE }}
+        run: |
+          uv run politician_monitor.py
+
+      - name: Commit and Push state change
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          if [ -f politician_state.json ]; then
+            git add politician_state.json
+            git commit -m "chore: update politician state [skip ci]" || echo "No changes to commit"
+            git push
+          fi
